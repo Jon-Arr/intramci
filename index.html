@@ -437,6 +437,16 @@
             ('Grupo asignado*+'="MAT-N1-EXPERTO" OR 'Grupo asignado*+'="MONITOREO - CMSC" OR 'Grupo asignado*+'="MCI" OR 'Grupo asignado*+'="CC ATT 3PLAY" OR 'Grupo asignado*+'="ECC MAT2 3 Play" OR 'Grupo asignado*+'="CCATT" OR 'Grupo asignado*+'="CUMBRE1" OR 'Grupo asignado*+'="CUMBRE2" OR 'Grupo asignado*+'="DATINT" OR 'Grupo asignado*+'="DATMAY" OR 'Grupo asignado*+'="EPCA" OR 'Grupo asignado*+'="EPHVIR" OR 'Grupo asignado*+'="EXPERTO" OR 'Grupo asignado*+'="MECC N2" OR 'Grupo asignado*+'="MESAS - MGC" OR 'Grupo asignado*+'="TELCO TERRENO" OR 'Grupo asignado*+'="PROVEEDOR 1" OR 'Grupo asignado*+'="PROVEEDOR 2" OR 'Grupo asignado*+'="CCATT_REXT") AND ( 'Estado*'="Resuelto") AND ( 'Sigla Cliente'!="B.DE.CHILE" AND 'Sigla Cliente'!="BIBLIOTECA" AND 'Sigla Cliente'!="MINSAL" AND 'Sigla Cliente'!="LOTERIA" AND 'Sigla Cliente'!="ENTELPCS" AND 'Sigla Cliente'!="ENTEL" AND 'Sigla Cliente'!="EM.LIPIGAS" AND 'Sigla Cliente'!="B.CHILE" AND 'Sigla Cliente'!="SS MAULE" AND 'Sigla Cliente'!="S.METROP.N" AND 'Sigla Cliente'!="660823" AND 'Sigla Cliente'!="AMERICPERU" AND 'Sigla Cliente'!="VTR.GLOBAL" AND 'Sigla Cliente'!="PRONTO" AND 'Sigla Cliente'!="54099" AND 'Sigla Cliente'!="FONASA" AND 'Sigla Cliente'!="IFX.NETW" AND 'Sigla Cliente'!="SS.COQBO" AND 'Sigla Cliente'!="SEREMINSAL" AND 'Sigla Cliente'!="D.S.ARAUCO" AND 'Sigla Cliente'!="GL.NET.CH" AND 'Sigla Cliente'!="SEREMISAL" AND 'Sigla Cliente'!="SALUDORIEN" AND 'Sigla Cliente'!="V .CONCHA" AND 'Sigla Cliente'!="16422" AND 'Sigla Cliente'!="SERV.VI A" AND 'Sigla Cliente'!="SER.S.PMON" AND 'Sigla Cliente'!="SALUD" ) AND ( 'Operación'="TELCO") AND ('Status_Reason_Hidden' !="Op - En Observacion con Client" AND 'Status_Reason_Hidden'!="Op - Accion Necesaria N2" AND 'Status_Reason_Hidden'!="Op - Requiere Interv. Comercia" AND 'Status_Reason_Hidden' !="Seguimiento de Entel Necesario") AND 'Status_Reason_Hidden'!="N2 Especialista Soluciona" AND ('Segmento' != "OPERADORA" AND 'Segmento'!="CORPORACION" AND 'Segmento'!="FILIAL ENTEL")
           </div>
         </div>
+
+        <div class="card">
+          <div style="display:flex; justify-content:space-between; align-items:center;">
+            <h3>6. Macro Warning Activos</h3>
+            <button class="btn btn-primary btn-sm" onclick="copyText('macro6')">📋 Copiar</button>
+          </div>
+          <div class="copy-box" id="macro6">
+            ('Segmento' ="EMPRESA" OR 'Segmento' = "PERSONA") AND ('Estado*' != "Cancelado" AND 'Estado*' != "Cerrado") AND ('Grupo asignado*+' = "N1_WARNING_ACTIVO")
+          </div>
+        </div>
       </section>
 
       <!-- 4. TIPIFICAR -->
